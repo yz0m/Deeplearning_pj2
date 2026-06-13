@@ -1,5 +1,4 @@
 '''
-Scripts to download and generate data
+Several utils, in particular for experiments
 '''
-
-from . import loaders
+from . import nn
